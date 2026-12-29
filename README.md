@@ -1,6 +1,6 @@
 # Tyler Beattie, RN
 
-I'm a registered nurse with 12+ years of experience, and I build health record apps. I hold HL7's FHIR App Builder Credential and I'm finishing a master's in Health Information Management (informatics and data analytics). I also work as a clinical expert testing healthcare AI.
+I'm a registered nurse with 12+ years of experience, and I built Brown Bag, a health record app. I hold HL7's FHIR App Builder Credential and I'm finishing a master's in Health Information Management (informatics and data analytics). I also work as a clinical expert testing healthcare AI.
 
 **Start with [Brown Bag](https://github.com/BurroClurse/BrownBag-Showcase).** It turns the medicine lists from your doctor, hospital and pharmacy into one, and you share it by QR code. Hiring, or interested in using it? Message me on LinkedIn for a live walkthrough.
 
